@@ -1,0 +1,28 @@
+# Credentials & Environment
+.env
+.venv/
+env/
+venv/
+*.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Project-specific Redundancy (Cleanup)
+llm/llm_engine.py
+error.txt
+out.txt
+out2.txt
+out3.txt
+agent.cpython-311.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Specific
+.DS_Store
+Thumbs.db

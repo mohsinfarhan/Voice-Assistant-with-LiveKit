@@ -1,0 +1,18 @@
+[project]
+name = "voice-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cartesia>=3.0.2",
+    "deepgram-sdk>=6.0.1",
+    "google-genai>=1.66.0",
+    "livekit>=1.1.2",
+    "livekit-api>=1.1.0",
+    "livekit-agents>=1.4.4",
+    "numpy>=2.4.3",
+    "python-dotenv>=1.2.2",
+    "silero-vad>=6.2.1",
+    "torch>=2.10.0",
+]
